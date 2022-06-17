@@ -1,1 +1,1 @@
-Welcome to the PlasmaSpeaker wiki!
+# BYU ECEn Plasma Speaker Demo

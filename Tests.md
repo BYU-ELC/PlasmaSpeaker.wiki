@@ -16,3 +16,21 @@ Say we have a roughly linear gain of 17.25x on output voltage at this frequency.
 If the flyback follows the 1:1 (voltage step : turn ratio) properties of a traditional transformer, this would mean that our secondary has a turn ratio of ~0.05797. With our 9-turn primary, this would mean our secondary has ~155 turns.
 
 Does a commercial flyback transformer exist with this ratio?
+
+# Audio
+
+As our driver circuit outputs a square wave at the frequency of the input as it exceeds a fixed reference value (ideally 0V), normal audio files work as input, but are very noisy. We've found that the arc sounds best when the driver input is given a single sawtooth wave or midi "chiff" voice with no sustain (midi "square waves" are less reliable).
+
+### Resources
+
+Tone Generator for Testing: [https://www.szynalski.com/tone-generator/](https://www.szynalski.com/tone-generator/)
+
+Online MIDI synth: [https://signal.vercel.app/](https://signal.vercel.app/)
+
+Experimental Audio -> Midi File Converter: [https://github.com/spotify/basic-pitch](https://github.com/spotify/basic-pitch)
+
+1-2 voice music files:
+* [https://onetesla.com/downloads](https://onetesla.com/downloads)
+* [https://onetesla.com/forum/viewtopic.php?f=17&t=1964](https://onetesla.com/forum/viewtopic.php?f=17&t=1964)
+
+We need a simple way to split these into different audio channels (left/right) if there is more than one note at a time, so we can split up the different notes onto our two coils.

@@ -11,6 +11,8 @@ You should only follow these steps if:
 * You are running the Plasma Speaker for the first time after a hardware change, or
 * The Regular Setup and Operation instructions are not working as expected.
 
+1. With the power disconnected, remove the acrylic cover.
+2. 
 TBC...
 
 # Regular Setup and Operation
@@ -22,3 +24,5 @@ Once you are set up, you are ready to operate the Plasma Speaker:
 1. Turn on the main power switch. The green PWR LED on each board should light. The red ACT LED on each board should remain off.
 2. Turn on the MP3 player. This is done by pressing the power/play button for 3 seconds.
 3. Play music! On the MP3 player, this is done by pressing the power/play button briefly. While music is playing, the red ACT LED on each board should light.
+
+**WARNING:** Do not run the Plasma Speaker for more than 30 minutes at a time. Allow it to cool for 10 minutes between runs.

@@ -12,7 +12,12 @@ You should only follow these steps if:
 * The Regular Setup and Operation instructions are not working as expected.
 
 1. With the power disconnected, remove the acrylic cover.
-2. 
+2. Connect the DC_IN terminal to the 24V supply with the correct polarity.
+3. If already connected, disconnect the PRIMARY terminal from the primary coil of the flyback transformer.
+4. If a cooling fan is used, make sure it is connected to the 12V_OUT terminal with the correct polarity.
+5. Make sure the spark gaps are set up properly. The distance between the anode (bolt) and the nearest part of the cathode (heatsink) should be [INSERT NUMBER] inches.
+6. Adjust the trim pot VR2...
+
 TBC...
 
 # Regular Setup and Operation

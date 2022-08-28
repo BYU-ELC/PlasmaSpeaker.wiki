@@ -1,5 +1,3 @@
-**THIS PAGE IS INCOMPLETE**
-
 This page is to help you get up and running with the Plasma Speaker demo. If you want to show off the demo, you're in the right place!
 
 # Safety

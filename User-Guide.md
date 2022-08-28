@@ -12,13 +12,13 @@ You should only follow these steps if:
 * The Regular Setup and Operation instructions are not working as expected.
 
 1. With the power disconnected, remove the acrylic cover.
-2. Connect the DC_IN terminal to the 24V supply with the correct polarity.
-3. If already connected, disconnect the PRIMARY terminal from the primary coil of the flyback transformer.
-4. If a cooling fan is used, make sure it is connected to the 12V_OUT terminal with the correct polarity.
-5. Make sure the spark gaps are set up properly. The distance between the anode (bolt) and the nearest part of the cathode (heatsink) should be [INSERT NUMBER] inches.
-6. Adjust the trim pot VR2...
-
-TBC...
+2. Disconnect the primary winding of the flyback transformer from the PCB.
+3. Connect an oscilloscope probe to pin 3 of IC2 (NE555). The right side of R9 can also be used.
+4. Connect power.
+5. Adjust the trim pot VR2 until you can see a square wave on the oscilloscope. Then adjust it back until the square wave just barely disappears. You want the trim pot to be set as close to the threshold as possible, but where the square wave does not appear. The farther you are from the threshold, the more voltage will be required on the audio line to trigger the arc.
+6. While pressing the test-fire button (SW1), adjust the trim pot VR1 until the square wave has a frequency of 22.5 kHz.
+7. Disconnect power and the oscilloscope. Reattach the primary coil with the correct polarity.
+8. Reattach the acrylic cover.
 
 # Regular Setup and Operation
 The setup of the Plasma Speaker is simple:

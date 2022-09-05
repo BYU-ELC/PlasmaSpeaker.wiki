@@ -1,8 +1,8 @@
-### Board Rev v1
+### Board Rev 1
 
 The first revision of the Plasma Speaker board is a single-layer clone of the [Franzoli Electronics Easy-Flyback I](https://franzolielectronics.com/easy-flyback-i/) based on the schematic posted on his site. We created this board as an initial proof of concept and for testing our demo design and any electronics upgrades.
 
-### Rev 1.5
+### Board Rev 1.5
 
 We quickly found that Franzoli's Easy-Flyback I design produced a great resonating arc and could produce tones with tailored input from a frequency generator, but struggled with general audio playback and line level audio from small devices. It also used complex filters and feedback that made it difficult to debug. We made the following modifications either dead-bug or on a separate breadboard:
 * We replaced the zener diode-based 12V regulation circuit with an off-the shelf 12V regulator LM7812 for cleaner, more reliable output with less heat dissipation

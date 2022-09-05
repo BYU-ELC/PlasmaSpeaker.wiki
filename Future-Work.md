@@ -12,7 +12,7 @@ The oscillator was copied from Franzoli and it is a mess. It could use a complet
 * What frequency should it run at? Franzoli said it works best at 22.5kHz, but we haven't tested that.
 
 # PCB
-* Add "pin 1" markings for the ICs. Typically this is done with a small dot in the silkscreen next to pin 1. This will make it easier when you need to install an IC (or rather, the IC holder).
+* Add "pin 1" markings for the ICs. Typically this is done with a small dot in the silkscreen next to pin 1. This will make it easier when you need to install an IC (or rather, the IC socket).
 
 # Components
 * Use a standard 1/4 watt resistor for R2. The exact value of this resistor is not important, it will just affect the corner frequency of the high-pass filter. Anything close to 80 ohms will do.

@@ -1,7 +1,7 @@
 This page is to help you get up and running with the Plasma Speaker demo. If you want to show off the demo, you're in the right place!
 
 # Safety
-**WARNING:** This demo uses very high voltage. The voltage generated across the spark gap is high enough to be lethal. Do not operate the demo without the acrylic cover secured in place.
+**WARNING:** This demo uses very high voltage. The voltage generated across the spark gap is high enough to be lethal. Do not operate the demo without the acrylic cover secured in place. Develop and operate at your own risk!
 
 # First-Time Setup
 This section explains how to set up the Plasma Speaker for the first time.

@@ -30,3 +30,16 @@ Once you are set up, you are ready to operate the Plasma Speaker:
 4. Play music! On the MP3 player, this is done by pressing the power/play button briefly. While music is playing, the red ACT LED on each board should light.
 
 **WARNING:** Do not run the Plasma Speaker for more than 30 minutes at a time. Allow it to cool for 10 minutes between runs.
+
+# Preparing Audio Files
+There are many ways one could prepare an audio file for use on the Plasma speaker. Here are the 3 simplest:
+1. [Easy; Good Sound] Find an "8-bit" audio file on the internet (ex: YouTube), preferably with fewer than 4 tones at once at any given point in the song. These songs generally sound better on the plasma speaker, as they retain the tune while stripping out noisy frequencies and most amplitude modulation.
+2. [Easy; OK Sound] Find any (preferably simple) audio file for testing; Some sound great!
+3. [Medium; Best Sound] Find a 2-4 voice MIDI file (ideally specifically made for Tesla Coils), bring it into a [MIDI Player](https://signal.vercel.app/edit), and either play it directly to the Plasma speaker or export a .wav or .mp3 file for the mp3 player. If possible, look for ways to split the music into an "upper" and "lower" part in a MIDI editor, and export the parts on different audio channels (balanced left and 
+balanced right), as this will allow the different parts to be played on different plasma arcs. This has been done, but we have no documentation on how yet.
+    * [Tutorial on Preparing Simplified Tesla Coil MIDI Files from Normal Audio Files](https://www.easternvoltageresearch.com/tesla-coil-workshop/how-to-edit-tesla-coil-midi-files2/)
+    * [Forum Post on High Voltage Forum with MIDI Files](https://highvoltageforum.net/index.php?PHPSESSID=6hoeakevhv4c3621p6pg672501&topic=118.0)
+    * [Optimized MIDI Files for Classic Tunes](https://github.com/teslaworksumn/tesla-coil-midi)
+
+# Routine Maintenance
+  * Sand down electrode points (with power off!)

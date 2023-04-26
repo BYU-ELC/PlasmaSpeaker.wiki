@@ -41,9 +41,10 @@ There are many ways one could prepare an audio file for use on the Plasma speake
         1. Download MIDI file
         2. Track -> Clone
         3. Change left / right balance to opposite sides for the two tracks
-        4. Open each track, and delete notes that won't be in that channel
-        5. File -> Export Mixed Audio -> Change Audio Format -> "Stereo" -> OK
-        6. **NOTE:** Anvil Studio limits exports to 1 minute long without a $19 lifetime license. If we use this we'll either stick to 1-minute song clips or buy a license for the shop.
+        4. Change instrument to "Lead 2 (sawtooth)" for both channels
+        5. Open each track, and delete notes that won't be in that channel
+        6. File -> Export Mixed Audio -> Change Audio Format -> "Stereo" -> OK
+        7. **NOTE:** Anvil Studio limits exports to 1 minute long without a $19 lifetime license. If we use this we'll either stick to 1-minute song clips or buy a license for the shop.
     * [Tutorial on Preparing Simplified Tesla Coil MIDI Files from Normal Audio Files](https://www.easternvoltageresearch.com/tesla-coil-workshop/how-to-edit-tesla-coil-midi-files2/)
     * [Forum Post on High Voltage Forum with MIDI Files](https://highvoltageforum.net/index.php?PHPSESSID=6hoeakevhv4c3621p6pg672501&topic=118.0)
     * [Optimized MIDI Files for Classic Tunes](https://github.com/teslaworksumn/tesla-coil-midi)
